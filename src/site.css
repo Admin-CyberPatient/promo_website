@@ -1,0 +1,4 @@
+/* Page-level rules the canvas host gave the board. Everything else lives in the board's own styles. */
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #ffffff; }
+#app { overflow-x: clip; }
