@@ -36,6 +36,8 @@ function morph(from: Node, to: Node) {
     return;
   }
   const fe = from as Element;
+  // an element marked data-own is run by its own script (visitDemo.ts): leave it and its children alone
+  if (fe.hasAttribute('data-own')) return;
   syncAttrs(fe, to as Element);
   morphChildren(fe, to as Element);
 }
